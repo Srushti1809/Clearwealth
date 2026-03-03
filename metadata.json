@@ -1,0 +1,9 @@
+{
+  "name": "ClearWealth",
+  "description": "A comprehensive fintech platform for intelligent tax management, financial literacy, and secure wealth building.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
